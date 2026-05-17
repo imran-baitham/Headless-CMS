@@ -24,6 +24,12 @@
 .DS_Store
 *.pem
 
+.agents
+
+AGENTS.md
+CLAUDE.md
+skills-lock.json
+
 # debug
 npm-debug.log*
 yarn-debug.log*
